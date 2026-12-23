@@ -1,0 +1,18 @@
+@charset "UTF-8";
+
+body {
+    background-color: #628981;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+h1 {
+    background-color: lightskyblue;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.exact-code {
+  white-space: pre;
+  font-family: monospace; /* Optional: makes it look like code */
+}

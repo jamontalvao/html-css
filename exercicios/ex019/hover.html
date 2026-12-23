@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de hover</title>
+    <style>
+        body {
+            background-color: #598556;
+            color: white;
+        }
+
+        h1 {
+            color: burlywood;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            font-style: italic;
+            text-shadow: 2px 2px 6px black;
+            text-align: center;
+        }
+
+        p {
+            font-size: 1.25em;
+            text-align: center;
+        }
+
+        div {
+            height: 75px;
+            width: 1000px;
+            background-color: #628981;
+        }
+
+        div > p {
+            display: none
+        }
+
+        div:hover {
+            background-color: rgba(0, 0, 255, 0.671);
+        }
+
+        div:hover > p {
+            display: block;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h1>Vamos testar HOVER! :D</h1>
+    <hr>
+    <p>Passa o mouse aqui embaixo :3</p>
+    <div>
+        <marquee behavior="alternate" direction="right">!!! PASSE O MOUSE AQUI RÁPIDO !!!</marquee>
+        <p>escondi um texto mueheheheheh >:3</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,124 @@
+@charset "UTF-8";
+
+:root {
+    --cor-fundo: #99FFE0;
+    --cor-titulo: #125944;
+    --cor-link: #CCFFF0;
+
+    --fonte-titulo: 'iDroid', Arial, Helvetica, sans-serif;
+    --fonte-conteudo: 'League Spartan', Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    background-image: linear-gradient(to top, #61F2C7, #125944);
+    border-radius: 15px;
+    margin-top: 0px;
+    padding-top: 0px;
+}
+
+header > h1 {
+    font: normal bolder 2.5em 'Fragment Mono', Arial, Helvetica, sans-serif;
+    color: white;
+    text-align: center;
+    text-shadow: 2px 2px 6px black;
+    margin-bottom: 2rem;
+}
+
+header > h2 {
+    color: white;
+    font-style: italic;
+    font-size: 1.25em;
+    font-family: Arial, Helvetica, sans-serif;
+    text-shadow: 1px 1px 3px black;
+    text-align: center;
+}
+
+.links {
+    background-image: linear-gradient(to bottom, #61F2C7, #125944);
+    border-radius: 15px;
+}
+
+li > a {
+    color: var(--cor-link);
+    text-decoration: none;
+    text-align: center;
+}
+
+ul {
+  text-align: center;
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+main {
+    background-color: white;
+    min-width: 320px;
+    max-width: 900px;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0px 0px 16px black;
+}
+
+img {
+    width: 100%;
+}
+
+article > p {
+    font-family: var(--fonte-conteudo);
+    font-size: 1.5em; 
+    text-align: justify; 
+    display: inline-block;
+}
+
+main > strong {
+    background-color: var(--cor-titulo);
+    color: var(--cor-link);
+}
+
+h3 {
+    text-align: center; 
+    margin-bottom: 0.5rem;
+    font-family: var(--fonte-titulo); 
+    font-size: 1.5rem; 
+    background-color: var(--cor-fundo); 
+    color: var(--cor-titulo);
+}
+
+.bugdroid {
+    display: block; 
+    margin: auto;
+    max-width: 350px;
+}
+
+iframe {
+    display: block; 
+    margin: auto;
+}
+
+footer {
+    border-radius: 10px;
+    margin-top: 1rem;
+    background-color: #125944;
+    color: white;
+    font-size: 0.8em;
+    padding: 5px;
+    text-align: center;
+    font-style: italic;
+}
+
+aside {
+    border-radius: 10px;
+    margin-top: 0.5rem;
+    background-color: #125944;
+    color: white;
+}

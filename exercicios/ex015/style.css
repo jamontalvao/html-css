@@ -1,0 +1,39 @@
+@charset "UTF-8";
+
+body {
+    height: 100%;
+    background-color: #B6D9E8;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: medium;
+    background-image: linear-gradient(to RIGHT, #b7f54b, #4CB5E8);
+}
+
+main {
+    background-image: linear-gradient(to right, #DBE247, #FFFFFF);
+    margin: auto;
+    width: 650px;
+    padding: 10px;
+    border-radius: 15px;
+    box-shadow: 15px 15px 25px hwb(0 0% 100% / 0.459);
+}
+
+p {
+    color: rgb(58, 23, 23);
+    width: 600px;
+    font-size: medium;
+    text-align: justify;
+    white-space: pre;
+}
+
+h1 {
+    color: black;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-style: italic;
+    text-shadow: 2px 2px 0px gray;
+}
+
+h2 {
+    color:black;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    
+}

@@ -1,0 +1,29 @@
+@charset "UTF-8"; 
+
+body {
+    background-color: #598556;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h1 {
+    font-family: 'Gravitas One', 'Times New Roman', Times, serif;
+    font-size: 2.5em;
+    font-weight: bold;
+    font-style: italic;
+}
+
+h2 {
+    text-decoration: underline;
+    font-family: 'Gravitas One', Arial, Helvetica, sans-serif;
+    font-size: 1.6em;
+    font-weight: 400;
+}
+
+p {
+    text-indent: 20px;
+    font-family: 'Playwrite FR Trad', Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 1em;
+    font-weight: 600;
+}
