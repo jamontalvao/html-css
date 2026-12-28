@@ -19,6 +19,8 @@ header {
     border-radius: 15px;
     margin-top: 0px;
     padding-top: 0px;
+    display: block;
+    margin: auto;
 }
 
 header > h1 {
@@ -76,7 +78,7 @@ img {
 article > p {
     font-family: var(--fonte-conteudo);
     font-size: 1.5em; 
-    text-align: justify; 
+    text-align: center; 
     display: inline-block;
 }
 
@@ -100,8 +102,12 @@ h3 {
     max-width: 350px;
 }
 
-iframe {
-    display: block; 
+.video iframe {
+    width: 100%;
+    display: block;
+    max-width: 560px;
+    height: auto;
+    aspect-ratio: 16 / 9;
     margin: auto;
 }
 
