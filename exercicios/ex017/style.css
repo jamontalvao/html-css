@@ -1,0 +1,29 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: 'Digital-7';
+    src: url(fontes/digital-7/digital-7.ttf) format(truetype);
+}
+
+body {
+    background-color: #598556;
+    color: white;
+    font-family: 'Nabla', Arial, sans-serif;
+}
+
+h1 {
+    font-weight: bold;
+    font-style: italic;
+    font-size: 3em;
+}
+
+h2 {
+    text-decoration: underline;
+    font-weight: bold;
+    font-size: 2.5em;
+}
+
+p {
+    font-family: 'Allura', Times, serif;
+    font-size: 2em;
+}

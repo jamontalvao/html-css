@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mídia em HTML5</title>
+</head>
+<body style="background-color: #598556; color: white;">
+    <h1>Imagens dinâmicas</h1>
+    <hr>
+    <p>Seguinte, tente abrir esse site em todos os dispositivos que você tiver. Ou mude o tamanho do navegador. Você decide.</p>
+    
+    <picture>
+        <source media="(max-width: 750px)" srcset="imagens/foto-p.png" type="image/png">
+        <source media="(max-width: 1000px)" srcset="imagens/foto-m.png" type="image/png">
+        <img src="imagens/foto-g.png" alt="Foto grande">
+    </picture>
+
+    <p>Seguinte, não sei você mas eu tô com uma baita vontade de escutar música. Vou aprender a reproduzir uns áudios aí. Escuta "Otsukare Summer" do Halcali:</p>
+    <audio controls preload="metadata" autoplay controls loop>
+        <source src="midia/otsukare-summer.mp3" type="audio/mpeg" controls autoplay download>
+        <source src="midia/otsukare-summer.wav" type="audio/wav" controls autoplay>
+        <source src="midia/otsukare-summer.ogg" type="audio/ogg" controls autoplay>
+        <p>Ah que pena, teu navegador não suporta áudio :( <a href="midia/otsukare-summer.mp3" download>Baixe aqui</a> e escute depois em um programa.</p>
+    </audio>
+</body>
+</html>
