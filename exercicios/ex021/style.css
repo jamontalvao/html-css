@@ -1,0 +1,50 @@
+@charset "UTF-8";
+
+:root {
+    --cor-fundo: #598556;
+    --cor1: #00BC63;
+    --cor2: #125944;
+    --cor3: #61F2C7;
+    --cor4: #99FFe0;
+    --cor5: #CCFFF0;
+}
+
+body {
+    background-image: url(imagens/pattern003.png);
+    color: white;
+    font: italic bold 1.5em Arial, Helvetica, sans-serif;
+    text-align: center;
+    text-decoration: underline;
+
+}
+
+header {
+    background-image: linear-gradient(to bottom, var(--cor-fundo), var(--cor2));
+    border-radius: 10px;
+    text-shadow: 4px 4px 8px black;
+}
+
+div.square {
+    display: inline-block;
+    border: 1px solid black;
+    border-radius: 5px;
+    box-shadow: 1.5px 2.5px 2px black;
+    width: 350px;
+    height: 350px;
+    margin: auto;
+}
+
+div#um {
+    background-color: var(--cor-fundo);
+
+}
+
+div#dois {
+    background-image: radial-gradient(circle, var(--cor1), var(--cor2), var(--cor3));
+
+}
+
+div#tres {
+    background-image: url(imagens/wallpaper001.jpg);
+
+}
