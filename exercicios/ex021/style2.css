@@ -1,0 +1,52 @@
+@charset "UTF-8";
+
+:root {
+    --cor1: #33B89F;
+    --cor2: #33B872;
+    --cor3: #46A8B8;
+    --cor4: #33B845;
+    --cor5: #5289B8;
+}
+
+body {
+    background-image: url(imagens/pattern002.png);
+    background-size: 50px 50px;
+    background-repeat: repeat-y;
+}
+
+main {
+    background-image: url(https://img.magnific.com/premium-vector/quiet-clear-blue-water-surface-seamless-pattern-illustration-modern-flat-cartoon-background-design_945009-286.jpg?semt=ais_hybrid&w=740&q=80);
+    border-radius: 10px;
+    width: 450px;
+    margin: auto;
+}
+
+article > h2 {
+    color: black;
+    text-shadow: 2px 2px 4px black;
+    text-align: center;
+    text-decoration: underline;
+    font: italic bold 1.75em Arial, Helvetica, sans-serif;
+}
+
+article > p {
+    color: white;
+    font: 1.25em 'Times New Roman';
+    text-align: center;
+    background-color: #46A8B8;
+    border-radius: 5px;
+}
+
+header {
+    color: white;
+    background-image: linear-gradient(to bottom, var(--cor2), var(--cor1));
+    box-shadow: 0px 0px 16px black;
+    border-radius: 10px;
+    margin: auto;
+    font: italic bold 1.5em Arial, Helvetica, sans-serif;
+    text-align: center;
+    text-decoration: underline;
+    text-shadow: 3px 3px 6px black;
+}
+
+
