@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root {
+    --cor1: #33B89F;
+    --cor2: #33B872;
+    --cor3: #46A8B8;
+    --cor4: #33B845;
+    --cor5: #5289B8;
+    }
+
+    body {
+        background-color: var(--cor2);
+        background-size: cover;
+        background-image: url(imagens/20261218_150448.jpg);
+        background-position: center top;
+    }
+
+    header {
+    color: white;
+    background-image: linear-gradient(to bottom, var(--cor2), var(--cor1));
+    box-shadow: 0px 0px 16px black;
+    border-radius: 10px;
+    margin: auto;
+    font: italic bold 1.5em Arial, Helvetica, sans-serif;
+    text-align: center;
+    text-decoration: underline;
+    text-shadow: 3px 3px 6px black;
+    }
+    
+    .manter-linhas {
+        white-space: pre-line;
+    }
+
+    main {
+        background-image: url(imagens/pattern003.png);
+        height: 560px;
+        width: 550px;
+        border: 2.5px solid black;
+        border-radius: 10px;
+    }
+
+    main > p {
+        background-color: rgba(188, 143, 143, 0.591);
+        color: darkred;
+        font-weight: bold;
+        font-size: 2.25em;
+        text-align: center;
+        border-radius: 10px;
+    }
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Testando a propriedade background-size com imagem de fundo</h1>
+    </header>
+    <main>
+        <p class="manter-linhas">Hand in glove
+            The sun shines out of our behinds
+            No, it's not like any other love
+            This one is different, because it's us
+            Hand in glove
+            We can go wherever we please
+            And everything depends upon
+            How near you stand to me
+            And if the people stare
+            Then the people stare
+            Oh, I really don't know and I really don't care
+        </p>
+        </main>
+</body>
+</html>
